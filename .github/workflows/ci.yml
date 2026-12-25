@@ -108,6 +108,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/navasaivarun-31/ticketrouter_el_navasaivarun_0575:latest
+            ghcr.io/navasaivarun-31/ticketrouter_el_navasaivarun_0575:${{ github.sha }}
 
